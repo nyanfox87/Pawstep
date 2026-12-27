@@ -6,8 +6,6 @@
 
 讓狐狸娘或貓咪在 Windows 桌面上追著你的滑鼠跑。拉開距離時，牠會加快腳步。突然停手，牠會滑一小段才站穩。靜止五秒，牠就在原地睡著。
 
-Pawstep 的靈感來自 [Cat Cursor](https://www.catcursor.space/)。
-
 [![狐狸娘、月牙黑貓、蜜橘虎斑和雪白虎斑正面搖尾巴](docs/media/Tail.gif)](docs/media/Pawstep.mp4)
 
 **[觀看九段動作示範（MP4，約 29 秒）](docs/media/Pawstep.mp4)**　·　[連續追趕示範](docs/media/Preview.gif)　·　[新增模型](AGENTS.md)
