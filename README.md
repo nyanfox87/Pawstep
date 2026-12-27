@@ -9,7 +9,7 @@ Pawstep 是一款 Windows 桌面寵物程式。移動滑鼠時，狐狸娘或貓
 >
 > 原作裡的小貓會追著游標跑。滑鼠停久了，牠還會趴下來打個盹。
 >
-> 謝謝原作者的巧思！如果你也喜歡這個點子，歡迎[去玩玩 Cat Cursor](https://www.catcursor.space/)，多多支持原作者的創作。🐾
+> 謝謝原作者的巧思！如果你也喜歡這個點子，歡迎[去購買 Cat Cursor](https://www.catcursor.space/)，多多支持原作者的創作。🐾
 >
 > ---
 >
