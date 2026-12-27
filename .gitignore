@@ -1,0 +1,18 @@
+# Build output and executables from earlier versions
+/*.exe
+/Cursors/
+/Models/
+/build/
+/dist/
+
+# Local development and packages
+/.vs/
+/bin/
+/obj/
+*.user
+*.suo
+*.log
+*.pdb
+*.zip
+Thumbs.db
+Desktop.ini
